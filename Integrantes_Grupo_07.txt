@@ -1,8 +1,8 @@
 GRUPO 07 – OPERAÇÕES DO CD
 
-Integrantes: 1. Luana da Silva Amaral 2. Larissa da Silva Amaral
-Oliveira 3. Gabriel Luís Câmara Bernardi
-4. Jorge Luís Martiniano
+Integrantes: 1. Luana da Silva Amaral RA 2760742513014 2. Larissa da Silva Amaral RA 2760742513013
+Oliveira 3. Gabriel Luís Câmara Bernardi RA 2760742413011
+4. Jorge Luís Martiniano RA 2760742413025
 
 Repositório público do trabalho no GitHub:
 https://github.com/lmartiniano83-ux/Logistica_Digital_Grupo7
